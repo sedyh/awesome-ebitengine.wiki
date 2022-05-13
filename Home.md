@@ -1,12 +1,12 @@
-# <img align="right" width="120px" src="https://user-images.githubusercontent.com/19890545/150690287-d7a7a4c0-ce89-4c49-8043-5af0348e615e.png" alt="awesome-ebiten" title="awesome-ebiten" /> Useful articles and best practices
+### <img align="right" width="120px" src="https://user-images.githubusercontent.com/19890545/150690287-d7a7a4c0-ce89-4c49-8043-5af0348e615e.png" alt="awesome-ebiten" title="awesome-ebiten" /> Useful articles and best practices
 
 A curated list of useful Ebiten and gamedev articles.
 
-### Contents
+#### Contents
 
 - [Internals](#internals)
 
-### Internals
+#### Internals
 
 <a href="#contents"><img src="https://user-images.githubusercontent.com/19890545/150034365-6561ab71-5cb4-466f-996c-ae4204ef7c12.png" alt="back" title="back" width="16px"/></a> *Implementation details of the library, game loop, etc.*
 
