@@ -20,6 +20,8 @@ A curated list of useful Ebiten and gamedev articles.
 
 * [roguelike-tutorial](https://www.fatoldyeti.com/categories/roguelike-tutorial) - A series of articles describing how to create a roguelike game in Go, following (roughly) the steps outlined in [how-to-write-a-roguelike-in-15-steps](http://www.roguebasin.com/index.php?title=How_to_Write_a_Roguelike_in_15_Steps).
 
+* [golab-gamedev-with-go](https://github.com/tommyblue/golab-2020-go-game-development/blob/master/Slides.pdf) - A workshop on creating games on Go with Ebitengine.
+
 * [making-a-game-in-go](https://www.joshdeprez.com/77) - A series of articles describing the process of creating a point-and-click adventure game "Awakeman".
 
 * [creating-cool-games-with-ebiten-in-go](https://golangprojectstructure.com/creating-cool-games-with-ebiten-in-go) - A small article that briefly describes how to create a simple interactive application in a couple of lines of code.
