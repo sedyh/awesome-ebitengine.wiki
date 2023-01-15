@@ -13,6 +13,8 @@ A curated list of useful Ebiten and gamedev articles.
 
 * [tps-vs-fps](https://github.com/tinne26/tps-vs-fps) - This document aims to help users of the Ebiten game engine and shed some light on the topic of ticks per second (TPS) vs frames per second (FPS), which has proven to be a common point of confusion both for newcomers and experienced devs alike.
 
+* [kage-desk](https://github.com/tinne26/kage-desk) - A gentle introduction to the Kage shading language.
+
 
 #### Tutorials
 
