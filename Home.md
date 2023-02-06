@@ -15,6 +15,7 @@ A curated list of useful Ebiten and gamedev articles.
 
 * [kage-desk](https://github.com/tinne26/kage-desk) - A gentle introduction to the Kage shading language.
 
+* [how-rendering-works](https://docs.google.com/document/d/1m60UWG9LFWgpO1vQaf5cUPx3MIsyRGklbOkT2mPxoAo/edit?pli=1#heading=h.rvlaezb31cye) - How Ebitengine achieves efficent rendering with its simple Image API.
 
 #### Tutorials
 
