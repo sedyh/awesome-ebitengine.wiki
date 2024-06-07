@@ -4,18 +4,7 @@ A curated list of useful Ebiten and gamedev articles.
 
 #### Contents
 
-- [Internals](#internals)
 - [Tutorials](#tutorials)
-
-#### Internals
-
-<a href="#contents"><img src="https://user-images.githubusercontent.com/19890545/150034365-6561ab71-5cb4-466f-996c-ae4204ef7c12.png" alt="back" title="back" width="16px"/></a> *Implementation details of the library, game loop, etc.*
-
-* [tps-vs-fps](https://github.com/tinne26/tps-vs-fps) - This document aims to help users of the Ebiten game engine and shed some light on the topic of ticks per second (TPS) vs frames per second (FPS), which has proven to be a common point of confusion both for newcomers and experienced devs alike.
-
-* [kage-desk](https://github.com/tinne26/kage-desk) - A gentle introduction to the Kage shading language.
-
-* [how-rendering-works](https://docs.google.com/document/d/1m60UWG9LFWgpO1vQaf5cUPx3MIsyRGklbOkT2mPxoAo/edit?pli=1#heading=h.rvlaezb31cye) - How Ebitengine achieves efficent rendering with its simple Image API.
 
 #### Tutorials
 
